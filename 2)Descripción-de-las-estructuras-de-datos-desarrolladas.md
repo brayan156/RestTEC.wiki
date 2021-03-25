@@ -1,1 +1,6 @@
-aaaaa
+### Estructuras JSON:
+* Se utilizan diferentes estructuraras JSON para la comunicación de la res API con los las diferentes aplicaciones(WEB/Móvil) estas estructuras son leídas por medio de ..... y editadas ....
+
+### Listas:
+
+...
