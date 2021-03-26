@@ -18,4 +18,4 @@
 | Tomás Segura | Dudo de mi ser y comienzo un app nativa de android| 18/3/2021 |18/3/2021 | 3h 
 | Tomás Segura | Finalizo el app en ionic| 21/3/2021 |23/3/2021 | 7h 
 | Tomás Segura, Brayan León | Conectamos el app con el API| 22/3/2021 |25/3/2021 | 12h 
-| Tomás Segura, Brayan León, Juan Solís | Conectamos el proyecto y finalizamos la docu| 24/3/2021 |25/3/2021 | 12h 
+| Tomás Segura, Brayan León, Juan Solís | Conectamos el proyecto y finalizamos la docu| 24/3/2021 |25/3/2021 | 2d 
